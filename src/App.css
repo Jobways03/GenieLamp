@@ -1,0 +1,826 @@
+/* ---------- NAVBAR BASE ---------- */
+.custom-navbar {
+  padding: 15px 0;
+  background: transparent !important;
+  transition: all 0.3s ease-in-out;
+}
+
+/* .custom-navbar .logo {
+  height: 55px;
+} */
+
+.logo{
+  height: 70px;
+}
+.nav-item{
+  padding:0px 10px;
+}
+/* ---------- NAV LINKS ---------- */
+.custom-navbar .nav-link {
+  color: #000;
+  font-weight: 500;
+  padding: 20px 18px;
+  font-size: 20px;
+  transition: all 0.2s ease-in-out;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #1d3ede;
+  text-decoration: underline;
+}
+
+.custom-navbar .nav-link.active {
+  color: #1d3ede !important;
+  font-weight: 600;
+}
+
+/* ---------- EMAIL TEXT ---------- */
+.navbar-email {
+  color: #000;
+  font-weight: 600;
+  font-size: 20px;
+  margin-left: auto;
+}
+
+/* ---------- MOBILE TOGGLER ---------- */
+.navbar-toggler {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%280,0,0,0.8%29' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important;
+}
+
+/* ---------- MOBILE MENU ---------- */
+@media (max-width: 992px) {
+  .navbar-collapse {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 10px;
+    box-shadow: 0px 5px 18px rgba(0, 0, 0, 0.08);
+    animation: dropdown 0.3s ease forwards;
+  }
+
+  @keyframes dropdown {
+    0% {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .navbar-email {
+    margin-top: 15px;
+    display: block !important;
+    color: #1d3ede;
+  }
+
+  .custom-navbar .nav-link {
+    padding: 12px 5px;
+    display: block;
+    text-align: center;
+    color: #333;
+  }
+}
+
+/* --------------------------------------------------------------
+   GLOBAL RESET & BASE STYLES
+-------------------------------------------------------------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  transition: 0.2s ease-in-out;
+}
+
+ul {
+  list-style: none;
+}
+
+/* --------------------------------------------------------------
+   BANNER SECTION
+-------------------------------------------------------------- */
+
+.gtco-banner-area {
+  padding: 80px 0;
+}
+
+.gtco-banner-area h1 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #222;
+}
+
+.gtco-banner-area h1 span {
+  color: #1d3ede;
+}
+
+.gtco-banner-area p {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+.gtco-banner-area a {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #1d3ede;
+  color: white;
+  border-radius: 5px;
+}
+
+
+
+
+
+/* --------------------------------------------------------------
+   SERVICES (OLD TEMPLATE)
+-------------------------------------------------------------- */
+
+.gtco-feature {
+  padding: 80px 0;
+}
+
+.gtco-feature h2 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.gtco-feature small {
+  font-size: 14px;
+  color: #666;
+}
+
+
+
+/* --------------------------------------------------------------
+   NEW SERVICES (6 CARDS)
+-------------------------------------------------------------- */
+
+.new-services-section {
+  padding: 70px 0;
+  background: #f8faff;
+}
+
+.new-services-section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.new-service-card {
+  border-radius: 10px;
+  padding: 25px;
+  background: white;
+  transition: 0.3s ease;
+  border: none !important;
+}
+
+.new-service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 6px 22px rgba(0, 0, 0, 0.1);
+}
+
+.new-service-card img {
+  width: 70px;
+  margin-bottom: 15px;
+}
+
+
+
+
+
+/* --------------------------------------------------------------
+   INDUSTRIES SECTION
+-------------------------------------------------------------- */
+
+.industries-section {
+  padding: 80px 0;
+}
+
+.industries-section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.industry-card {
+  border-radius: 10px;
+  background: white;
+  padding: 25px;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.industry-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+}
+
+.industry-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.company-logos img {
+  width: 100px;
+  height: 50px;
+  object-fit: contain;
+  filter: grayscale(20%);
+  transition: 0.2s;
+}
+
+.company-logos img:hover {
+  filter: grayscale(0%);
+}
+
+
+
+
+
+/* --------------------------------------------------------------
+   ABOUT SECTION (OLD TEMPLATE CARDS)
+-------------------------------------------------------------- */
+
+.gtco-features {
+  padding: 80px 0;
+}
+
+.gtco-features h2 {
+  font-size: 32px;
+}
+
+.gtco-features .card {
+  border-radius: 12px;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.gtco-features .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.oval img {
+  padding-bottom: 10px;
+}
+
+
+
+/* --------------------------------------------------------------
+   FIXED NUMBERS SECTION — EXACT TEMPLATE DESIGN
+-------------------------------------------------------------- */
+
+.gtco-numbers-block {
+  background: #eef2ff;
+  padding-top: 20px !important;
+  padding-bottom: 100px !important;
+  position: relative;
+}
+
+/* Shape Styling */
+.gtco-numbers-block svg {
+  margin: 0 auto;
+  display: block;
+  width: 100%;
+  max-width: 1300px;
+}
+
+/* NUMBER CARDS */
+.numbers-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px 10px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  border: none !important;
+}
+
+.numbers-card h5 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #1d3ede;
+  margin-bottom: 8px;
+}
+
+.numbers-card p {
+  font-size: 16px;
+  color: #333;
+  margin-top: 5px;
+}
+
+.numbers-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .numbers-card {
+    padding: 20px 5px;
+    border-radius: 15px;
+  }
+
+  .numbers-card h5 {
+    font-size: 28px;
+  }
+}
+
+
+/* --------------------------------------------------------------
+   TESTIMONIALS (OWL CAROUSEL)
+-------------------------------------------------------------- */
+
+.gtco-testimonials {
+  padding: 80px 0;
+  background: #fafafa;
+}
+
+.gtco-testimonials .card {
+  border-radius: 12px;
+  padding: 25px;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.gtco-testimonials .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+}
+
+.gtco-testimonials img {
+  width: 90px;
+  margin: auto;
+  margin-bottom: 15px;
+}
+
+
+
+
+
+/* --------------------------------------------------------------
+   NEWS CARDS
+-------------------------------------------------------------- */
+
+.gtco-news {
+  padding: 80px 0;
+}
+
+.gtco-news h2 {
+  margin-bottom: 40px;
+}
+
+.gtco-news .card {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.gtco-news .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.15);
+}
+
+.gtco-news .card-body {
+  padding: 20px;
+}
+
+
+
+
+
+/* --------------------------------------------------------------
+   CONTACT PAGE
+-------------------------------------------------------------- */
+
+.contact-page input,
+.contact-page textarea {
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+}
+
+.contact-page button {
+  padding: 12px 25px;
+  background: #1d3ede;
+  color: white;
+  border-radius: 6px;
+}
+
+.map-container iframe {
+  border-radius: 12px;
+}
+
+/* --------------------------------------------------------------
+   FOOTER
+-------------------------------------------------------------- */
+
+#gtco-footer {
+  background: #f5f5f5;
+  padding: 70px 0;
+}
+
+#gtco-footer h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#gtco-footer a {
+  color: #444;
+  font-weight: 500;
+}
+
+#gtco-footer a:hover {
+  color: #1d3ede;
+}
+
+#gtco-footer .btn-primary {
+  background: #1d3ede;
+}
+
+#gtco-footer p {
+  padding-top: 20px;
+  text-align: center;
+  color: #777;
+}
+
+
+
+
+
+/* --------------------------------------------------------------
+   MOBILE RESPONSIVE FIXES
+-------------------------------------------------------------- */
+
+@media (max-width: 768px) {
+  .gtco-banner-area {
+    text-align: center;
+  }
+
+  .gtco-banner-area h1 {
+    font-size: 30px;
+  }
+
+  .new-service-card img {
+    width: 60px;
+  }
+
+  .industry-card img {
+    width: 50px;
+  }
+
+  #gtco-footer {
+    text-align: center;
+  }
+}
+
+
+/* --------------------------------------------------------------
+   CUSTOM TESTIMONIAL SLIDER (NO JQUERY)
+-------------------------------------------------------------- */
+
+.testimonial-slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.testimonial-card {
+  width: 380px;
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0px 5px 18px rgba(0, 0, 0, 0.12);
+  transition: 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.testimonial-img {
+  width: 120px;
+  margin: 0 auto 20px auto;
+}
+
+.testimonial-card .role {
+  font-size: 14px;
+  color: #777;
+}
+
+.testimonial-card p {
+  font-size: 15px;
+  margin-top: 12px;
+  color: #333;
+}
+
+/* Dots */
+.dots {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.dot {
+  height: 12px;
+  width: 12px;
+  margin: 0 6px;
+  background: #ccc;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.dot.active {
+  background: #1d3ede;
+  width: 35px;
+  border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .testimonial-card {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .testimonial-img {
+    width: 90px;
+  }
+}
+
+/* --------------------------------------------------------------
+   NEWS SLIDER (NO JQUERY)
+-------------------------------------------------------------- */
+
+.news-slider {
+  overflow: hidden;
+  position: relative;
+}
+
+.news-track {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+}
+
+.news-slide {
+  min-width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.news-card {
+  width: 90%;
+  max-width: 420px;
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.12);
+  transition: 0.3s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+}
+
+.news-img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.news-content {
+  padding: 20px;
+}
+
+.news-content h5 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.news-content p {
+  margin-top: 10px;
+  color: #444;
+  font-size: 15px;
+}
+
+.news-content a {
+  color: #1d3ede;
+  font-weight: bold;
+  margin-top: 10px;
+  display: inline-block;
+}
+
+/* Dots */
+.news-dots {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.news-dot {
+  height: 12px;
+  width: 12px;
+  background: #ccc;
+  border-radius: 50%;
+  margin: 0 5px;
+  display: inline-block;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.news-dot.active {
+  width: 35px;
+  background: #1d3ede;
+  border-radius: 10px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .news-img {
+    height: 180px;
+  }
+  .news-card {
+    max-width: 95%;
+  }
+}
+
+/* ----------------------------
+   PREMIUM FOOTER DESIGN
+----------------------------- */
+.footer {
+  background: #fafafa;
+  padding: 70px 20px 40px;
+  border-top: 1px solid #e0e0e0;
+  font-family: "Inter", sans-serif;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  gap: 60px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Columns */
+.footer-column {
+  flex: 1;
+  min-width: 260px;
+}
+
+/* Headings */
+.footer h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1d3ede;
+}
+
+.footer h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #1d3ede;
+}
+
+/* Links */
+.footer-links a {
+  display: block;
+  margin-bottom: 10px;
+  color: #444;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #1d3ede;
+}
+
+/* Contact Info */
+.footer-info p {
+  color: #444;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.footer-info .phone {
+  font-weight: 600;
+}
+
+.footer-info .email {
+  color: #1d3ede;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Social Icons */
+.social {
+  margin-top: 20px;
+  display: flex;
+  gap: 14px;
+  font-size: 20px;
+}
+
+.social i {
+  cursor: pointer;
+  color: #1d3ede;
+  transition: 0.2s ease;
+}
+
+.social i:hover {
+  color: #142ea6;
+}
+
+/* Form */
+.footer-contact input,
+.footer-contact textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.footer-contact input:focus,
+.footer-contact textarea:focus {
+  border-color: #1d3ede;
+}
+
+.footer-contact button {
+  background: #1d3ede;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.25s;
+}
+
+.footer-contact button:hover {
+  background: #142ea6;
+}
+
+.success {
+  color: green;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-inner {
+    flex-direction: column;
+  }
+}
+
