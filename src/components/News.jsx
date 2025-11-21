@@ -20,21 +20,6 @@ export default function News() {
       title: "Environment within IT industry",
       text: "The IT industry has evolved rapidly, driven by demand from education, corporations, and government...",
     },
-    {
-      img: news1,
-      title: "Aenean ultrices lorem quis blandit tempor...",
-      text: "Donec non sem mi. In hac habitasse platea dictumst. Nullam a feugiat augue...",
-    },
-    {
-      img: news2,
-      title: "Nam vel nisi eget odio pulvinar iaculis...",
-      text: "Donec non sem mi. Nulla mollis lobortis lectus. Maecenas tincidunt arcu sed ornare...",
-    },
-    {
-      img: news3,
-      title: "Morbi faucibus odio sollicitudin risus...",
-      text: "Nullam a feugiat augue. Nulla mollis lobortis lectus. Etiam vitae quam sit amet...",
-    },
   ];
 
   const [index, setIndex] = useState(0);

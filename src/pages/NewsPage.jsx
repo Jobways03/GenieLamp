@@ -22,21 +22,7 @@ export default function NewsPage() {
       title: "Environment within IT industry",
       text: "The IT industry continues to evolve with rapid advancements, requiring updated skills and continuous new learning.",
     },
-    {
-      img: news1,
-      title: "Aenean ultrices lorem quis blandit tempor.",
-      text: "Donec non sem mi. Nullam a feugiat augue, et porta metus. Nulla mollis lobortis lectus.",
-    },
-    {
-      img: news2,
-      title: "Nam vel nisi eget odio pulvinar iaculis.",
-      text: "Hac habitasse platea dictumst. Maecenas tincidunt arcu sed ornare purus risus.",
-    },
-    {
-      img: news3,
-      title: "Morbi faucibus odio sollicitudin risus.",
-      text: "Nullam a feugiat augue. Fusce aliquet turpis. Morbi euismod purus non ligula.",
-    },
+   
   ];
 
   return (
