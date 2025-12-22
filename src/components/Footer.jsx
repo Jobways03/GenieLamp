@@ -42,29 +42,41 @@ export default function Footer() {
 
         {/* CONTACT INFO */}
         <div className="footer-column footer-info">
-          <h3>Address</h3>
-          <p>
-            Unit-NO: 7-140/1,
-            <br />
-            E 5, Nagendra Nagar,
-            <br />
-            Scientist Colony, Habsiguda,
-            <br />
-            Hyderabad – 500007
-          </p>
+          <h3>Our Offices</h3>
+
+          {/* Office 1 */}
+          <div className="office-block">
+            <h4>Office – 1</h4>
+            <p>
+              Unit No: 7-140/1,
+              <br />
+              E 5, Nagendra Nagar,
+              <br />
+              Scientist Colony, Habsiguda,
+              <br />
+              Hyderabad – 500007
+            </p>
+          </div>
+
+          {/* Office 2 */}
+          <div className="office-block">
+            <h4>Office – 2</h4>
+            <p>
+              43, Shramik Nagar,
+              <br />
+              Vinayak Nagar,
+              <br />
+              Hyderabad, Telangana,
+              <br />
+              India – 500047
+            </p>
+          </div>
 
           <p className="phone">📞 +91 96525 97929</p>
 
           <a href="mailto:hr@agenielamp.com" className="email">
-            hr@agenielamp.com
+            ✉️ hr@agenielamp.com
           </a>
-
-          {/* <div className="social">
-            <i className="fab fa-facebook-f"></i>
-            <i className="fab fa-twitter"></i>
-            <i className="fab fa-linkedin-in"></i>
-            <i className="fab fa-google"></i>
-          </div> */}
         </div>
       </div>
 

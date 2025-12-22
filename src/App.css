@@ -824,3 +824,42 @@ ul {
   }
 }
 
+.footer-info h3 {
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.office-block {
+  margin-bottom: 14px;
+}
+
+.office-block h4 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #111827;
+}
+
+.footer-info p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #374151;
+}
+
+.phone {
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.email {
+  display: inline-block;
+  margin-top: 6px;
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.email:hover {
+  text-decoration: underline;
+}
