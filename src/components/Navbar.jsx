@@ -1,23 +1,36 @@
-import { useState } from "react";
-import { Link } from "react-router-dom";
+import { useState, useEffect } from "react";
+import { Link, useLocation } from "react-router-dom";
 import logo from "../assets/images/logo.png";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const location = useLocation();
 
-  const toggleMenu = () => {
-    setIsOpen(!isOpen);
-  };
+  const toggleMenu = () => setIsOpen(!isOpen);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 30);
+    window.addEventListener("scroll", onScroll);
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  const navLinks = [
+    { to: "/", label: "Home" },
+    { to: "/services", label: "Services" },
+    { to: "/about", label: "About" },
+    { to: "/news", label: "News" },
+    { to: "/industries", label: "Industries" },
+    { to: "/contact", label: "Contact" },
+  ];
 
   return (
-    <nav className="navbar navbar-expand-lg custom-navbar">
+    <nav className={`navbar navbar-expand-lg custom-navbar ${scrolled ? "scrolled" : ""}`}>
       <div className="container">
-        {/* Logo */}
         <Link className="navbar-brand" to="/">
-          <img src={logo} className="logo" alt="Genie logo" />
+          <img src={logo} className="logo" alt="GenieLamp" />
         </Link>
 
-        {/* Mobile Toggle Button */}
         <button
           className={`navbar-toggler ${isOpen ? "" : "collapsed"}`}
           type="button"
@@ -26,49 +39,24 @@ export default function Navbar() {
           <span className="navbar-toggler-icon"></span>
         </button>
 
-        {/* Menu */}
         <div className={`navbar-collapse ${isOpen ? "show" : "collapse"}`}>
-          <ul className="navbar-nav mr-auto align-items-lg-center">
-            <li className="nav-item">
-              <Link className="nav-link" to="/" onClick={toggleMenu}>
-                Home
-              </Link>
-            </li>
-
-            <li className="nav-item">
-              <Link className="nav-link" to="/services" onClick={toggleMenu}>
-                Services
-              </Link>
-            </li>
-
-            <li className="nav-item">
-              <Link className="nav-link" to="/about" onClick={toggleMenu}>
-                About
-              </Link>
-            </li>
-
-            <li className="nav-item">
-              <Link className="nav-link" to="/news" onClick={toggleMenu}>
-                News
-              </Link>
-            </li>
-
-            <li className="nav-item">
-              <Link className="nav-link" to="/industries" onClick={toggleMenu}>
-                Industries
-              </Link>
-            </li>
-
-            <li className="nav-item">
-              <Link className="nav-link" to="/contact" onClick={toggleMenu}>
-                Contact
-              </Link>
-            </li>
+          <ul className="navbar-nav ms-auto align-items-lg-center">
+            {navLinks.map((link) => (
+              <li className="nav-item" key={link.to}>
+                <Link
+                  className={`nav-link ${location.pathname === link.to ? "active" : ""}`}
+                  to={link.to}
+                  onClick={toggleMenu}
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
           </ul>
 
-          {/* Right Side Email (visible on large screens) */}
-          <div className="navbar-email d-none d-lg-block">
-            Email: hr@agenielamp.com
+          <div className="navbar-email d-none d-lg-inline-block ms-3">
+            <i className="fa fa-envelope"></i>
+            hr@agenielamp.com
           </div>
         </div>
       </div>

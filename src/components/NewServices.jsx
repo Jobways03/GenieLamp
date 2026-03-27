@@ -5,124 +5,66 @@ import credential from "../assets/images/new-services/credential.png";
 import software from "../assets/images/new-services/software.png";
 import training from "../assets/images/new-services/training.png";
 
+const services = [
+  {
+    img: software,
+    title: "Software, IT Solutions & Cloud Platforms",
+    text: "Development of web apps, mobile apps, cloud software, platforms, integration systems, networking solutions, and IT consulting.",
+  },
+  {
+    img: recruitment,
+    title: "Domestic & International Recruitment",
+    text: "Recruitment and deployment of professionals, engineers, skilled and unskilled workers across India and abroad.",
+  },
+  {
+    img: verification,
+    title: "Employee Background Verification",
+    text: "Complete candidate background screening for high-trust roles across corporate, healthcare, government, education, airports, and financial sectors.",
+  },
+  {
+    img: credential,
+    title: "Employee Credential Verification",
+    text: "Verification of identity, address, education, employment history, criminal records, financial background, and all employee credentials.",
+  },
+  {
+    img: manpower,
+    title: "Manpower Supply & Staffing Services",
+    text: "Providing skilled, semi-skilled, unskilled, contract labor, and full-time staff across industries with complete workforce management solutions.",
+  },
+  {
+    img: training,
+    title: "Counseling, Training & Education Services",
+    text: "Job-oriented training, soft skills, career counseling, and employability improvement programs.",
+  },
+];
+
 export default function NewServices() {
   return (
-    <div
-      className="container-fluid"
-      style={{
-        paddingTop: "80px",
-        paddingBottom: "80px",
-        background: "#f8faff",
-      }}
-    >
+    <div className="container-fluid new-services-section">
       <div className="container">
-        <h2 className="text-center mb-5">Our Core Services</h2>
+        <div className="text-center mb-4">
+          <span className="section-badge">Our Expertise</span>
+          <h2 className="section-title">Our Core Services</h2>
+          <p className="section-subtitle">
+            Comprehensive solutions tailored for businesses of all sizes
+          </p>
+        </div>
 
         <div className="row">
-          {/* 1 - Manpower Supply */}
-          <div className="col-md-4 mb-4">
-            <div className="card shadow-sm border-0 h-100 p-3">
-              <img
-                src={software}
-                alt=""
-                style={{ height: "270px" }}
-                className="mb-3"
-              />
-              <h4>Software, IT Solutions & Cloud Platforms</h4>
-              <p>
-                Development of web apps, mobile apps, cloud software, platforms,
-                integration systems, networking solutions, and IT consulting.
-              </p>
+          {services.map((service, index) => (
+            <div className="col-md-4 mb-4" key={index}>
+              <div className="card new-service-card shadow-sm h-100 p-3">
+                <img
+                  src={service.img}
+                  alt={service.title}
+                  style={{ height: "240px", borderRadius: "12px", objectFit: "cover" }}
+                  className="mb-3"
+                />
+                <h4>{service.title}</h4>
+                <p>{service.text}</p>
+              </div>
             </div>
-          </div>
-          {/* 2 - Recruitment */}
-          <div className="col-md-4 mb-4">
-            <div className="card shadow-sm border-0 h-100 p-3">
-              <img
-                src={recruitment}
-                alt=""
-                // style={{ width: "70px" }}
-                className="mb-3"
-              />
-              <h4>Domestic & International Recruitment</h4>
-              <p>
-                Recruitment and deployment of professionals, engineers, skilled
-                and unskilled workers across India and abroad.
-              </p>
-            </div>
-          </div>
-
-          {/* 3 - Background Verification */}
-          <div className="col-md-4 mb-4">
-            <div className="card shadow-sm border-0 h-100 p-3">
-              <img
-                src={verification}
-                alt=""
-                style={{ height: "270px" }}
-                className="mb-3"
-              />
-              <h4>Employee Background Verification</h4>
-              <p>
-                Complete candidate background screening for high-trust roles
-                across corporate, healthcare, government, education, airports,
-                and financial sectors.
-              </p>
-            </div>
-          </div>
-
-          {/* 4 - Credential Verification */}
-          <div className="col-md-4 mb-4">
-            <div className="card shadow-sm border-0 h-100 p-3">
-              <img
-                src={credential}
-                alt=""
-                style={{ height: "270px" }}
-                className="mb-3"
-              />
-              <h4>Employee Credential Verification</h4>
-              <p>
-                Verification of identity, address, education, employment
-                history, criminal records, financial background, and all
-                employee credentials.
-              </p>
-            </div>
-          </div>
-
-          <div className="col-md-4 mb-4">
-            <div className="card shadow-sm border-0 h-100 p-3">
-              <img
-                src={manpower}
-                alt=""
-                style={{ height: "270px" }}
-                className="mb-3"
-              />
-              <h4>Manpower Supply & Staffing Services</h4>
-              <p>
-                Providing skilled, semi-skilled, unskilled, contract labor, and
-                full-time staff across industries with complete staffing and
-                workforce management solutions.
-              </p>
-            </div>
-          </div>
-
-          {/* 5 - Software & IT Solutions */}
-
-          {/* 6 - Training & Counseling */}
-          <div className="col-md-4 mb-4">
-            <div className="card shadow-sm border-0 h-100 p-3">
-              <img
-                src={training}
-                alt=""
-                style={{ height: "270px" }}
-                className="mb-3"
-              />
-              <h4>Counseling, Training & Education Services</h4>
-              <p>
-                Job-oriented training, soft skills, career counseling, and
-                employability improvement programs.
-              </p>
-            </div>
-          </div>
+          ))}
         </div>
       </div>
     </div>

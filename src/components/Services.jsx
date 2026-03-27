@@ -2,21 +2,16 @@ import learnImg from "../assets/images/learn-img.jpg";
 
 export default function Services() {
   return (
-    <div
-      className="container-fluid gtco-feature"
-      id="services"
-      style={{ paddingTop: "80px", paddingBottom: "80px" }}
-    >
+    <div className="container-fluid gtco-feature" id="services">
       <div className="container">
-        <div className="row">
+        <div className="row align-items-center">
           {/* Left Side (SVG + Image Clip) */}
-          <div className="col-md-7">
+          <div className="col-md-7 mb-4 mb-md-0">
             <div className="cover">
               <div
                 className="card position-relative"
-                style={{ border: "none" }}
+                style={{ border: "none", background: "transparent" }}
               >
-                {/* Background SVG */}
                 <svg
                   className="back-bg"
                   width="100%"
@@ -31,16 +26,8 @@ export default function Services() {
                       y1="76.604%"
                       y2="0%"
                     >
-                      <stop
-                        offset="0%"
-                        stopColor="rgb(1,230,248)"
-                        stopOpacity="1"
-                      />
-                      <stop
-                        offset="100%"
-                        stopColor="rgb(29,62,222)"
-                        stopOpacity="1"
-                      />
+                      <stop offset="0%" stopColor="rgb(1,230,248)" stopOpacity="1" />
+                      <stop offset="100%" stopColor="rgb(29,62,222)" stopOpacity="1" />
                     </linearGradient>
                   </defs>
                   <path
@@ -54,13 +41,12 @@ export default function Services() {
                   />
                 </svg>
 
-                {/* Clip Path SVG */}
                 <svg width="100%" viewBox="0 0 700 500">
                   <clipPath id="clip-path">
                     <path
                       d="M89.479,0.180 L512.635,25.932 C568.395,29.326 603.115,76.927 590.357,129.078
-                         L528.827,380.603 C518.688,422.048 472.661,448.814 427.190,443.300 
-                         L73.350,400.391 C32.374,395.422 -0.267,360.907 -0.002,322.064 
+                         L528.827,380.603 C518.688,422.048 472.661,448.814 427.190,443.300
+                         L73.350,400.391 C32.374,395.422 -0.267,360.907 -0.002,322.064
                          L1.609,85.154 C1.938,36.786 40.481,-2.801 89.479,0.180 Z"
                     />
                   </clipPath>
@@ -79,6 +65,7 @@ export default function Services() {
 
           {/* Right Side Text */}
           <div className="col-md-5">
+            <span className="section-badge">What We Do</span>
             <h2>
               We are talent providers <br /> for Business & Marketing Experts
             </h2>
@@ -95,12 +82,8 @@ export default function Services() {
               </small>
             </p>
 
-            <a href="#" className="btn btn-primary">
-              Learn More{" "}
-              <i
-                className="fa fa-angle-right"
-                style={{ marginLeft: "8px" }}
-              ></i>
+            <a href="/services" className="btn btn-primary mt-2">
+              Learn More <i className="fa fa-arrow-right" style={{ marginLeft: "8px" }}></i>
             </a>
           </div>
         </div>
